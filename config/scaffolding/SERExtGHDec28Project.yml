@@ -18,6 +18,11 @@ packages:
   gitUrl: https://github.com/ArtiKhareNew
   gitUsername: Radhika82
   gitBranch: main
+- name: upperfspackage
+  gitServerName: srcCtrl_bitbucket_Arti
+  gitUrl: https://bitbucket.org/testartiibm
+  gitUsername: artikhare
+  gitBranch: master
 services:
 - serviceName: project.serextghdec28.integrations:SER_Debuglog
   packages:
