@@ -8,10 +8,29 @@ packages:
   gitUsername: Radhika82
   gitBranch: main
 - name: substractpackage
+  version: "1.0"
   gitServerName: srcCtrl_gitlab_Arti
   gitUrl: https://gitlab.com/ArtiKhareGitlab
   gitUsername: ArtiKhareGitlab
   gitBranch: nestedbranch/new
+- name: LowerFSPackage
+  gitServerName: RW_GH_SH
+  gitUrl: https://github.com/ArtiKhareNew
+  gitUsername: Radhika82
+  gitBranch: main
+services:
+- serviceName: project.serextghdec28.integrations:SER_Debuglog
+  packages:
+  - name: SERExtGHDec28Project
+    version: "1.0"
+  - name: substractpackage
+    version: "1.0"
+  - name: LowerFSPackage
+    version: "2.0"
+- serviceName: pub.flow:debugLog
+  packages:
+  - name: WmPublic
+    version: 11.1.0.0.2110
 configurationVariables:
   jdbcfunc.SAPTxStore.failFastMode: false
   jdbcfunc.SAPTxStore.connPoolAlias: SAP TxStore Pool
